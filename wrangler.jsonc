@@ -1,0 +1,5 @@
+{
+  "name": "govtjobs-oauth",
+  "main": "dist/oauth-provider.js",
+  "compatibility_date": "2026-02-03"
+}
